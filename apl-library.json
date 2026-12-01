@@ -1,0 +1,20 @@
+{
+  "name": "jsonpickle",
+  "package": "jsonpickle",
+  "version": "1.0.0",
+  "title": "مكتبة jsonpickle — تسلسل الكائنات إلى JSON للغة APL",
+  "description": "تسلسل الكائنات إلى JSON. كلمات عربية للغة APL تلف حزمة jsonpickle.",
+  "entry": "jsonpickle_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jsonpickle"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jsonpickle"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jsonpickle"
+}
